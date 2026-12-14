@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Consolidated Repository Notice:** This repository has been consolidated into **[`bcdennis/protected-graph-circuit-complexity`](https://github.com/bcdennis/protected-graph-circuit-complexity)** (under [`prior_tracks/r34-circuit-bounds/`](https://github.com/bcdennis/protected-graph-circuit-complexity/tree/main/prior_tracks/r34-circuit-bounds)).
+>
+> **Upgrades in the consolidated repo:** Pure Lean 4.36.0 machine-checked proofs (`0 sorry`, `0 native_decide`) of all-$k$ Kupitz ladders, exact bare **$B(\mathrm{COVER}(Q_3)) = 19$** (upgrading `>= 18`), all 256 partial 3-cubes, universal matching UBs, and 11+ protected polyhedra. See **[`LEAN_VERIFICATION_STATUS.md`](https://github.com/bcdennis/protected-graph-circuit-complexity/blob/main/LEAN_VERIFICATION_STATUS.md)** for the complete Lean vs. non-Lean status matrix.
+
+---
+
 # R34 Boolean Circuit Lower Bounds & Structural Theorems
 
 Zero-dependency machine-checked certificates, standalone Python verifiers, and self-contained proofs addressing Colin N. Kupitz's **R34** Boolean circuit complexity problems over the binary basis $U_2 = \{\mathrm{AND}, \mathrm{OR}, \mathrm{NOT}\}$ (unit gate cost, unrestricted fan-out, constants free; cf. [kupitzc.github.io](https://kupitzc.github.io/blog/index.html#take-matrix) and [Zenodo 25167495](https://zenodo.org/records/25167495)).
