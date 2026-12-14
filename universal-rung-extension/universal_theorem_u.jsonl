@@ -1,0 +1,10 @@
+{"id":0,"state":{"clauses":[],"t_var":-1,"b_var":-1,"t_val":0,"b_val":0},"target":0,"rule":"BASE_TAIL","lb":0}
+{"id":1,"state":{"clauses":[],"t_var":-1,"b_var":4,"t_val":0,"b_val":-1},"target":1,"rule":"REDUCE_BND_DUP","v":4,"child":0}
+{"id":2,"state":{"clauses":[1],"t_var":-1,"b_var":4,"t_val":0,"b_val":-1},"target":2,"rule":"REDUCE_UNIT","v":0,"child":1}
+{"id":3,"state":{"clauses":[17],"t_var":-1,"b_var":4,"t_val":0,"b_val":-1},"target":2,"rule":"BASE_PEND_B","lb":2}
+{"id":4,"state":{"clauses":[3,17],"t_var":-1,"b_var":4,"t_val":0,"b_val":-1},"target":4,"rule":"FANOUT_2_SPLIT","v":1,"c0":2,"c1":3}
+{"id":5,"state":{"clauses":[17,11],"t_var":3,"b_var":4,"t_val":-1,"b_val":-1},"target":5,"rule":"PIN_1","v":3,"val":0,"child":4}
+{"id":6,"state":{"clauses":[9],"t_var":3,"b_var":-1,"t_val":-1,"b_val":0},"target":3,"rule":"BASE_PEND_T","lb":3}
+{"id":7,"state":{"clauses":[11],"t_var":3,"b_var":-1,"t_val":-1,"b_val":0},"target":4,"rule":"REDUCE_DUP","v":1,"twin":0,"child":6}
+{"id":8,"state":{"clauses":[11],"t_var":3,"b_var":4,"t_val":-1,"b_val":-1},"target":5,"rule":"REDUCE_BND_DUP","v":4,"child":7}
+{"id":9,"state":{"clauses":[11,21],"t_var":3,"b_var":4,"t_val":-1,"b_val":-1},"target":7,"rule":"FANOUT_2_SPLIT","v":2,"c0":5,"c1":8}

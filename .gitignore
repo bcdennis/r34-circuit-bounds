@@ -1,0 +1,21 @@
+# Generated binaries
+gen_s4_50_cert
+emit_universal_u
+emit_q3_18_cert
+audit_staircase
+symbolic_doubling
+test_c4_gadgets
+ub_q4_heal
+push_s4_51
+diag_s4_51
+check_mon_q4_50
+*.o
+*.out
+
+# Large regenerated S_4 certificates (~253 MB each)
+s4-lower-bound/cert_s4_fc48.jsonl
+s4-lower-bound/cert_s4_mon49.jsonl
+
+# Python caches
+__pycache__/
+*.pyc
